@@ -1,0 +1,34 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.env/
+.envrc
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+
+# Test, coverage, and log artifacts
+.coverage
+htmlcov/
+pytestdebug.log
+.pytest_cache/
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.swp
+
+# Application artifacts
+models/
+crop_model.joblib
+yield_model.joblib
+
+# OS-specific noise
+.DS_Store
+Thumbs.db
